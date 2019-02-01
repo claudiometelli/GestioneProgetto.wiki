@@ -1,0 +1,1 @@
+## Benvenuto nella wiki per gli utilizzatori del programma!
