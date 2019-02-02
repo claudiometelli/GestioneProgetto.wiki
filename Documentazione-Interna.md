@@ -10,8 +10,7 @@ La classe Attivita presenta tutti gli attributi visibili anche in tabella nell' 
 La classe Calcolatore, rappresentate appunto il calcolatore presenta un unico metodo pubblico che si occupa del calcolo richiamando tutti gli altri metodi della classe.
 
 Il problema del calcolo è stato così analizzato:
-//IMG
-//IMG
+![Schema Attività](https://i.imgur.com/uAZCFqP.png)
 
 In figura sono rappresentate due casistiche che sono le principali su cui è stato analizzato il problema e che racchiudono tutti i casi possibili.
 
