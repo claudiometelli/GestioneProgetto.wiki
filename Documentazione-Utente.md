@@ -7,7 +7,7 @@ Qui troverai tutte le informazioni per utilizzare il programma
 L'interfaccia si presenta così.
 È immediatamente visibile come essa sia divisa in varie parti:
 * Vi è una tabella che mostra le attività inserite con i relativi dati(inizialmente ES, EF, LS, LF e criticità non saranno presenti fino a quando non si effettua il calcolo relativo).
-* Vi è un form per l'inserimento delle attività con ID, un breve descrizione di quest'ultima, la durata ed i suoi predecessori, ed uno per l'eliminazione.
+* Vi è un form per l'inserimento delle attività con ID, la durata ed i suoi predecessori, ed uno per l'eliminazione.
 * Sono poi disponibili varie opzioni: è infatti possibile selezionare i giorni non lavorativi, così che essi non siano tenuti in considerazione nel calcolo, ed è inoltre possibile inserire ed eliminare una serie di giorni festivi e dunque non lavorativi per la stessa motivazione.
 * Sono poi presenti due modalità di calcolo ai fini del progetto: data di inizio e data di fine:
 È infatti possibile scegliere se la data inserita è quella iniziale o finale. Il software calcolerà automaticamente la data mancante.
