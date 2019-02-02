@@ -2,7 +2,7 @@
 
 Qui troverai tutte le informazioni per utilizzare il programma
 
-![Schermata](https://i.imgur.com/YEKwHRo.png)
+![Schermata](https://i.imgur.com/oToBJPm.png)
 
 L'interfaccia si presenta così.
 È immediatamente visibile come essa sia divisa in varie parti:
